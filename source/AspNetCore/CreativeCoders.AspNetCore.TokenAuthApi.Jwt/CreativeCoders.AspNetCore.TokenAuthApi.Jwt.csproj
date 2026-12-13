@@ -9,6 +9,7 @@
     <ItemGroup>
         <PackageReference Include="JetBrains.Annotations"/>
         <PackageReference Include="Microsoft.AspNetCore.Authentication.JwtBearer"/>
+        <PackageReference Include="Microsoft.Bcl.Cryptography"/>
     </ItemGroup>
 
     <ItemGroup>
